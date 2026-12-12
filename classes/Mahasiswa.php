@@ -1,4 +1,3 @@
-
 <?php
 // Class Mahasiswa: mengelola data dan perhitungan nilai mahasiswa
 class Mahasiswa {
@@ -73,7 +72,6 @@ class Mahasiswa {
 
         $cek->bind_param("s", $nim);
         $cek->execute();
-
         $hasil = $cek->get_result();
 
         if ($hasil->num_rows > 0) {
@@ -116,9 +114,7 @@ class Mahasiswa {
 
     // Fungsi menampilkan data mahasiswa
     public function tampilkan() {
-
         $sql = "SELECT * FROM mahasiswa ORDER BY id DESC";
-
         $hasil = $this->koneksi->query($sql);
 
         $data = [];
@@ -129,6 +125,6 @@ class Mahasiswa {
 
         return $data;
     }
-}
 
+}
 ?>
