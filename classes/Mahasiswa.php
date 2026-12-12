@@ -1,6 +1,6 @@
 
 <?php
-
+// Class Mahasiswa: mengelola data dan perhitungan nilai mahasiswa
 class Mahasiswa {
 
     // Property
