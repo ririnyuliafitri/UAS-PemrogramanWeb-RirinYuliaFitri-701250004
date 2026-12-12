@@ -1,4 +1,5 @@
 <?php
+// Halaman utama: form input nilai dan tabel data mahasiswa
 session_start();
 require_once 'config/koneksi.php';
 require_once 'classes/Mahasiswa.php';
